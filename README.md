@@ -7,6 +7,7 @@ To future-proof this code, you should pass in a figure as shown below:
 
 fig, ax = plt.subplots()
 ax.scatter([1, 2, 3], [1, 2, 3])
+
 ####### other plotting actions...
 st.pyplot(fig)"""
 
@@ -17,6 +18,7 @@ To future-proof this code, you should pass in a figure as shown below:
 
 fig, ax = plt.subplots()
 ax.scatter([1, 2, 3], [1, 2, 3])
+
 ####### other plotting actions...
 st.pyplot(fig)"""
 
